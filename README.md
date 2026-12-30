@@ -408,7 +408,7 @@ These synthetic CSVs record total `delivery_minutes` only — no rider counts, t
 | Tool | Task | Prompt Summary | What It Got Wrong | What You Changed |
 | :---- | :---- | :---- | :---- | :---- |
 | Claude | Conceptualisation & SQL code Verification | How to approach the task and Validating `a3.sql`, `b1.sql`, `b2.sql` | Error in the code written in `b1.sql` | Replaced corrected code |
-| Antigravity | Part B5 table writing | Summarise Welch 95% CIs into `report_part_a_b.md` | Rounded off the Values | Corrected with exact 3-decimal figures |
+| Antigravity | Part B5 table writing | Summarise Welch 95% CIs | Rounded off the Values | Corrected with exact 3-decimal figures |
 | Antigravity | Part C | Initial idea of dashboard and formulation | \- | Validated & Executed `dashboard_spec.md`  |
 | Antigravity  | Part D & E  | Writing part E & formulating part D | Error in `Pipeline.py` | Replaced corrected code |
 | Antigravity | Reporting & Generating README docs file | Gave the whole code & project resource to draft  | \- | Validated and executed `README.md` |
