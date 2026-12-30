@@ -55,7 +55,6 @@ def main() -> None:
     con = sqlite3.connect("qc.db")
     df.to_sql("orders_clean", con, if_exists="replace", index=False)
 
-    # Derived helper columns in pandas (delivered orders only for SLA analysis)
     deliv = df[df["status"] == "delivered"].copy()
     deliv["order_dt"] = pd.to_datetime(deliv["order_ts"])
     deliv["hour"] = deliv["order_dt"].dt.hour
