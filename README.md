@@ -1,4 +1,5 @@
-# Capstone1_BlinkIt_Umang
+# Blinkit Regional Operations Analytics Capstone — Mumbai & Bengaluru
+
 ## Contents (A1 to E5, in Order)
 
 - **Part A — Clean Data & Baseline:** [A1](#a1-data-cleaning--reconciliation-cleanpy) · [A2](#a2-sla-compliance-kpi-card--boundary-check--10-vs--10) · [A3](#a3-baseline-in-sql-qcdb--sqla3_baselinesql-vs-pandas-analysispy) · [A4](#a4-stakeholder-map-interest-vs-influence-grid)  
@@ -402,12 +403,15 @@ These synthetic CSVs record total `delivery_minutes` only — no rider counts, t
 
 ### E4
 
-| Tool | Task |
-| :---- | :---- |
-| Claude | Initial conceptualisation |
-| Antigravity | Task B5 table writing |
-| Antigravity | Task D |
-| Antigravity | Summarise and reporting |
+### 
+
+| Tool | Task | Prompt Summary | What It Got Wrong | What You Changed |
+| :---- | :---- | :---- | :---- | :---- |
+| Claude | Conceptualisation & SQL code Verification | How to approach the task and Validating `a3.sql`, `b1.sql`, `b2.sql` | Error in the code written in `b1.sql` | Replaced corrected code |
+| Antigravity | Part B5 table writing | Summarise Welch 95% CIs into `report_part_a_b.md` | Rounded off the Values | Corrected with exact 3-decimal figures |
+| Antigravity | Part C | Initial idea of dashboard and formulation | \- | Validated & Executed `dashboard_spec.md`  |
+| Antigravity  | Part D & E  | Writing part E & formulating part D | Error in `Pipeline.py` | Replaced corrected code |
+| Antigravity | Reporting & Generating README docs file | Gave the whole code & project resource to draft  | \- | Validated and executed `README.md` |
 
 ### E5. Engineering & Documentation Quality Checklist
 
